@@ -1,0 +1,1 @@
+[https://smallpdf.com/shared#st=aea65443-3892-441b-9c0f-20680ae63b38&fn=Ecommerce-converted.pdf&ct=1562346869080&tl=word&rf=link](https://smallpdf.com/shared#st=aea65443-3892-441b-9c0f-20680ae63b38&fn=Ecommerce-converted.pdf&ct=1562346869080&tl=word&rf=link)
